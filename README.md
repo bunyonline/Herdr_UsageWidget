@@ -2,6 +2,8 @@
 
 A usage strip for the [Herdr](https://herdr.dev) desktop app's sidebar. It shows how full your current agent's context is, and how much of your **Claude Code**, **Codex** and **Antigravity** limits you've used.
 
+<p align="center"><img src="docs/screenshot.png" alt="The usage strip: a context bar, then 5-hour and weekly limit bars for Claude Code, Codex and Antigravity" width="420"></p>
+
 > **Author's note:** This is very much vibe coded. I'm releasing it because I don't see any further upgrades for it, and I've since moved away from Herdr. Feel free to f*ck around with this repo and fix it however you like. I'll check on it once in a while.
 
 ## What it shows
